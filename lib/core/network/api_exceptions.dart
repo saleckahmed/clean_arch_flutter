@@ -2,7 +2,7 @@ import 'package:clean_arch/core/network/api_error.dart';
 import 'package:dio/dio.dart';
 
 class ApiExceptions {
-  static ApiError handleError(DioError error) {
+  static ApiError handleError(DioException error) {
     switch (error.type) {
       case DioException.connectionTimeout:
         return ApiError(message: "Lost Connection");

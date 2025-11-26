@@ -3,7 +3,7 @@ import 'package:dio/dio.dart';
 class DioClient {
   final Dio dio = Dio(
     BaseOptions(
-      baseUrl: "https://sonic-zdi0.onrender.com/api",
+      baseUrl: "https://jsonplaceholder.typicode.com/",
       headers: {"Content-Type": "application/json"},
     ),
   );
@@ -22,5 +22,5 @@ class DioClient {
     );
   }
 
-  // Dio get() => dio;
+  Dio get() => dio;
 }
